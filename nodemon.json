@@ -1,0 +1,7 @@
+{
+  "watch": ["server.js", ".env"],
+  "ext": "js,json",
+  "ignore": ["node_modules"],
+  "delay": "1000",
+  "verbose": true
+}
